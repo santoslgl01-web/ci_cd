@@ -56,3 +56,6 @@ This Turborepo has some additional tools already setup for you:
 - [TypeScript](https://www.typescriptlang.org/) for static type checking
 - [ESLint](https://eslint.org/) for code linting
 - [Prettier](https://prettier.io) for code formatting
+## CI/CD
+
+CI/CD stands for Continuous Integration and Continuous Deployment (or Delivery). It helps teams automatically build, test, and deploy code changes so releases are faster and more reliable.
